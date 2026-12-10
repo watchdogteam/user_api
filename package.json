@@ -9,8 +9,8 @@
     },
     "devDependencies": {
         "axios": "^1.1.2",
-        "laravel-vite-plugin": "^0.7.2",
-        "vite": "^4.2.3",
+        "laravel-vite-plugin": "^3.2.1",
+        "vite": "^8.4.2",
         "@commitlint/cli": "^17.5.1",
         "@commitlint/config-conventional": "^17.4.4",
         "@semantic-release/changelog": "^6.0.3",
